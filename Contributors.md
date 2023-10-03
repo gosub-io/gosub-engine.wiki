@@ -4,4 +4,5 @@ A list of main contributors and maintainers and their respective timezones. This
 
 | user | location | timezone |
 |--|--|--|
-|@jaytaph | Netherlands | CEST (UTC+2) / CET (UTC+1) | 
+|@jaytaph | Netherlands | CEST (UTC+2) / CET (UTC+1) |
+|@kiyoshika | United States | EST (UTC-5) / EDT (UTC-4) | 
