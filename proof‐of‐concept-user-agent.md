@@ -37,18 +37,21 @@ Does it support multiple languages? (can we have text resources in different lan
 
 Does the toolkit support native elements and behaviour you expect from the given platform (resizing, closing, keyboard shortcuts etc)
 
-
 # Toolkit comparison
 
-| Feature           | Toolkit | Supports |
-|-------------------|---------|----------|
-| Multi platform    |         |          |
-| Mobile            |         |          |
-| Multi window      |         |          |
-| Multi tab         |         |          |
-| Menu              |         |          |
-| Alternate windows |         |          |
-| Multi lingual     |         |          |
-| Native elements   |         |          |
+(example data)
+
+| Feature           | QT      | GTK |
+|-------------------|---------|-----|
+| Multi platform    | yes[^1] | yes |
+| Mobile            | yes     | no  |
+| Multi window      |         |     |
+| Multi tab         |         |     |
+| Menu              |         |     |
+| Alternate windows |         |     |
+| Multi lingual     |         |     |
+| Native elements   |         |     |
+
+[^1]: QT is multi platform, but the mobile version is a different codebase.
 
 
