@@ -37,6 +37,20 @@ Does it support multiple languages? (can we have text resources in different lan
 
 Does the toolkit support native elements and behaviour you expect from the given platform (resizing, closing, keyboard shortcuts etc)
 
+# Candidate toolkits and their info
+This section contains a list of all (known) toolkits we like to test and try. Each of them should have a link to a proof-of-concept repository found in the gosub-browser organisation.
+
+## Toolkit 1
+
+| | |
+|-|-|
+|**Name**| Toolkit 1 |
+|**Link**| https://www.gosub.io |
+|**Poc Link** | https://github.com/gosub-browser/poc-toolkit1 |
+|**Status** | in progress |
+
+
+
 # Toolkit comparison
 
 (example data)
