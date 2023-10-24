@@ -1,0 +1,48 @@
+# proof-of-concept gosub useragent
+
+## Multi platform
+
+Can we have a single codebase for multiple platforms (mostly: Linux, OSX, Windows)
+
+## Mobile platform
+
+This should be optional. It would make more sense to have a native android / ios app.
+
+## Multi window
+
+Does the toolkit support having multiple windows open. Can they "run" in different processes?
+
+## Multi tab
+
+Does the toolkit support a tabbed interface, where each tab contains its own render view? Can these tabs be separated as processes?
+
+## Menu
+
+Can it display a (native) menu bar?
+
+## Alternate windows
+
+Does it allow dialog and subwindows like a configuration menu etc?
+
+## Multi lingual
+
+Does it support multiple languages? (can we have text resources in different languages, and can we change the language on-the-fly?)
+
+## Native elements
+
+Does the toolkit support native elements and behaviour you expect from the given platform (resizing, closing, keyboard shortcuts etc)
+
+## Toolkit comparison
+
+| Feature           | Toolkit |
+|-------------------|---------|
+| Multi platform    |         |
+| Mobile            |         |
+| Multi window      |         |
+| Multi tab         |         |
+| Menu              |         |
+| Alternate windows |         |
+| Multi lingual     |         |
+| Native elements   |         |
+
+
