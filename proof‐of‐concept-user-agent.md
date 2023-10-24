@@ -1,48 +1,54 @@
 # proof-of-concept gosub useragent
 
-## Multi platform
+In order to make a informed decision on which toolkit to use, we need to have a proof-of-concept useragent that can be used 
+to compare the different toolkits. This document describes the requirements for this proof-of-concept.
+
+## Requirements
+
+### Multi platform
 
 Can we have a single codebase for multiple platforms (mostly: Linux, OSX, Windows)
 
-## Mobile platform
+### Mobile platform
 
 This should be optional. It would make more sense to have a native android / ios app.
 
-## Multi window
+### Multi window
 
 Does the toolkit support having multiple windows open. Can they "run" in different processes?
 
-## Multi tab
+### Multi tab
 
 Does the toolkit support a tabbed interface, where each tab contains its own render view? Can these tabs be separated as processes?
 
-## Menu
+### Menu
 
 Can it display a (native) menu bar?
 
-## Alternate windows
+### Alternate windows
 
 Does it allow dialog and subwindows like a configuration menu etc?
 
-## Multi lingual
+### Multi lingual
 
 Does it support multiple languages? (can we have text resources in different languages, and can we change the language on-the-fly?)
 
-## Native elements
+### Native elements
 
 Does the toolkit support native elements and behaviour you expect from the given platform (resizing, closing, keyboard shortcuts etc)
 
-## Toolkit comparison
 
-| Feature           | Toolkit |
-|-------------------|---------|
-| Multi platform    |         |
-| Mobile            |         |
-| Multi window      |         |
-| Multi tab         |         |
-| Menu              |         |
-| Alternate windows |         |
-| Multi lingual     |         |
-| Native elements   |         |
+# Toolkit comparison
+
+| Feature           | Toolkit | Supports |
+|-------------------|---------|----------|
+| Multi platform    |         |          |
+| Mobile            |         |          |
+| Multi window      |         |          |
+| Multi tab         |         |          |
+| Menu              |         |          |
+| Alternate windows |         |          |
+| Multi lingual     |         |          |
+| Native elements   |         |          |
 
 
